@@ -1,99 +1,15 @@
-# 👋 Hi, I'm Garik!
+# 💫 About Me:
+I'm 17 years old and currently focused on learning and mastering Python. I'm also expanding my skills into other programming languages and technologies, including JavaScript, TypeScript, C#, SQL, and more as I continue my journey.<br><br>I'm a fast learner, curious by nature, and always looking for new challenges that push me to improve. I'm especially passionate about Artificial Intelligence and believe AI will play a major role in shaping the future—much like the Industrial Revolution transformed the world in its time.<br><br>🚀 My goal: Keep learning, build meaningful projects, explore AI, and become a well-rounded software engineer.
 
-### Aspiring Data Scientist | Python Developer | Machine Learning Enthusiast
 
-I'm a curious and motivated learner focused on developing my skills in **Python, Data Science, Machine Learning, and Software Development**.
-
-I enjoy exploring datasets, solving programming challenges, building practical projects, and learning how technology can solve real-world problems.
-
-I'm particularly interested in Artificial Intelligence and how it will shape the future.
-
----
-
-## 🚀 Featured Portfolio
-
-Check out my [Data Science & Machine Learning Portfolio](https://github.com/TMINUSOMEGA/Data-Science-Portfolio).
-
-Some of my projects include:
-
-| Project | Area |
-|---|---|
-| Credit Card Fraud Detection | Classification |
-| Employee Attrition Prediction | Classification |
-| Spaceship Titanic | Classification |
-| Blueberry Yield Prediction | Regression |
-| Backpack Price Prediction | Regression |
-| Diabetes Prediction | Classification |
-| Bank Customer Churn Prediction | Classification |
-| Airline Passenger Satisfaction | Classification |
-
-Each project includes a Jupyter Notebook and a README explaining the objective, methodology, and results.
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=TMINUSOMEGA&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=TMINUSOMEGA&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=TMINUSOMEGA&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=TMINUSOMEGA&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 💻 Technologies & Tools
-
-**Languages**
-- Python
-- SQL
-- JavaScript
-- TypeScript
-- C#
-
-**Data Science & Machine Learning**
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- XGBoost
-
-**Development Tools**
-- Jupyter Notebook
-- Kaggle
-- Git
-- GitHub
-- PowerShell
-
----
-
-## 📚 Currently Learning
-
-- Advanced Python
-- Data Analysis and Visualization
-- Machine Learning Algorithms
-- SQL and Database Management
-- Artificial Intelligence
-- Software Development
-
----
-
-## 🎯 My Goals
-
-- Build more practical projects.
-- Strengthen my programming and problem-solving skills.
-- Develop a deeper understanding of Machine Learning and AI.
-- Create projects that demonstrate continuous learning and improvement.
-- Grow into a well-rounded software engineer.
-
----
-
-## 📊 GitHub Statistics
-
-![](https://github-readme-stats.shion.dev/api?username=TMINUSOMEGA&theme=dark&hide_border=true&show_icons=true)
-
-![](https://streak-stats.demolab.com/?user=TMINUSOMEGA&theme=dark&hide_border=true)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=TMINUSOMEGA&theme=dark&hide_border=true&layout=compact)
-
----
-
-## 🔗 Find Me
-
-- [GitHub](https://github.com/TMINUSOMEGA)
-- [Kaggle](https://www.kaggle.com/louisricky)
-- [Data Science Portfolio](https://github.com/TMINUSOMEGA/Data-Science-Portfolio)
-
----
-
-*Always learning. Always building. Always improving.*
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
