@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24,30&height=230&section=header&text=TMINUSOMEGA&fontSize=60&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Python%20%7C%20Data%20Science%20%7C%20Artificial%20Intelligence&descAlignY=57&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24,30&height=240&section=header&text=TMINUSOMEGA&fontSize=62&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Python%20%7C%20Data%20Science%20%7C%20Artificial%20Intelligence&descAlignY=56&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Python+Developer+%26+Data+Scientist;Aspiring+Software+Engineer;Passionate+about+Artificial+Intelligence;Always+Learning+%7C+Always+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=36BCF7&center=true&vCenter=true&width=720&lines=Python+Developer+%26+Data+Scientist;Aspiring+Software+Engineer;Passionate+about+Artificial+Intelligence;Always+Learning+%7C+Always+Building+%7C+Always+Improving" />
 
 <br/>
 
@@ -14,17 +14,17 @@
 
 ## 💫 About Me
 
-I'm currently focused on learning and mastering **Python**. At the same time, I'm expanding my skills into other programming languages and technologies including JavaScript, TypeScript, C#, SQL, and more.
+I'm currently focused on mastering **Python** while expanding into other languages and technologies such as JavaScript, TypeScript, C#, SQL, and more.
 
-I'm a fast learner, deeply curious by nature, and always looking for challenges that push me to improve. I'm especially passionate about **Artificial Intelligence** and firmly believe AI will play a major role in shaping the future of technology.
+I'm a fast learner, deeply curious by nature, and constantly seeking challenges that push me forward. I'm especially passionate about **Artificial Intelligence** and believe it will play a major role in shaping the future of technology.
 
-I enjoy building projects, exploring new concepts, solving real problems, and continuously leveling up my programming skills.
+I enjoy building real projects, exploring new concepts, solving problems, and continuously improving my skills as a developer.
 
 - 🔭 Currently focusing on **Python**, **Data Science**, and **Machine Learning**
 - 🌱 Deepening my knowledge in **Deep Learning**, **Computer Vision**, and **AI**
-- 💻 Working across multiple languages and modern development tools
+- 💻 Working with multiple programming languages and modern development tools
 - 📊 Building projects involving data analysis, visualization, and predictive modeling
-- 🚀 Goal: Keep learning, create meaningful projects, explore AI, and become a well-rounded software engineer
+- 🚀 Goal: Keep learning, create meaningful projects, explore AI deeply, and become a well-rounded software engineer
 
 ---
 
@@ -65,7 +65,7 @@ I enjoy building projects, exploring new concepts, solving real problems, and co
 
 ### 📊 Data Science Portfolio (Kaggle)
 
-A solid collection of practical data science and machine learning projects. Covers classification, regression, data cleaning, EDA, visualization, feature engineering, and model evaluation using real-world datasets.
+A collection of practical data science and machine learning projects covering classification, regression, data cleaning, exploratory data analysis, visualization, feature engineering, and model evaluation on real-world datasets.
 
 **Tech:** Python • Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn
 
@@ -76,7 +76,7 @@ A solid collection of practical data science and machine learning projects. Cove
 
 ### 🫁 ChestRay-JN
 
-Deep Learning + Computer Vision project that classifies chest X-ray images into **NORMAL** and **PNEUMONIA** using Ultralytics YOLO11, PyTorch, and Transfer Learning on the Kaggle Chest X-Ray dataset.
+Deep Learning and Computer Vision project that classifies chest X-ray images into **NORMAL** and **PNEUMONIA** using Ultralytics YOLO11, PyTorch, and Transfer Learning on the Kaggle Chest X-Ray dataset.
 
 **Tech:** Python • PyTorch • YOLO11 • Transfer Learning • Jupyter
 
@@ -89,7 +89,7 @@ Deep Learning + Computer Vision project that classifies chest X-ray images into 
 
 ### 🤖 ObserverX
 
-Self-hosted AI-powered web chat platform built with FastAPI, Docker Compose, and llama.cpp. Supports text conversations, image understanding, audio transcription (Whisper), and document processing — all running locally.
+Self-hosted AI-powered web chat platform built with FastAPI, Docker Compose, and llama.cpp. Supports text chat, image understanding, audio transcription (Whisper), and document processing — fully local.
 
 **Tech:** Python • FastAPI • Docker • llama.cpp • Whisper
 
@@ -130,10 +130,10 @@ A growing collection of Python data analysis and Jupyter Notebook projects focus
 ## 🎯 Currently Learning & Improving
 
 - Advanced Python concepts and best practices  
-- Data Analysis & Data Visualization  
+- Data Analysis and Data Visualization  
 - Machine Learning algorithms and model evaluation  
-- Deep Learning & Computer Vision  
-- Artificial Intelligence and LLMs  
+- Deep Learning and Computer Vision  
+- Artificial Intelligence and Large Language Models  
 - SQL and database management  
 - Software engineering and problem-solving  
 
@@ -155,6 +155,6 @@ A growing collection of Python data analysis and Jupyter Notebook projects focus
 
 ### 💡 Always learning. Always building. Always improving.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24,30&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24,30&height=110&section=footer" width="100%"/>
 
 </div>
