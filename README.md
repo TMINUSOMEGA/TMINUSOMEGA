@@ -218,7 +218,7 @@ A learning portfolio containing Python data-analysis work and practical exercise
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=TMINUSOMEGA&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub account statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=TMINUSOMEGA&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=21600" alt="GitHub account statistics" />
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TMINUSOMEGA&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=Jupyter%20Notebook&cache_seconds=21600" alt="Languages detected in public repositories" />
 
