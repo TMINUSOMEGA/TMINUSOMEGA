@@ -1,16 +1,10 @@
 <div align="center">
 
-<table width="100%" background="https://64.media.tumblr.com/90745e74ce8cd00b89f7d03370c67f40/9e262ae8cfde02ea-c0/s500x750/e7afbc1acce301cc47f85ebe5a8dc84ed6d9d633.gif">
-<tr>
-<td align="center" height="250">
+<img src="https://64.media.tumblr.com/90745e74ce8cd00b89f7d03370c67f40/9e262ae8cfde02ea-c0/s500x750/e7afbc1acce301cc47f85ebe5a8dc84ed6d9d633.gif" width="100%" height="250" alt="Animated profile banner" />
 
-<h1>TMINUSOMEGA</h1>
+<h1 align="center">TMINUSOMEGA</h1>
 
-<p><strong>SOFTWARE DEVELOPMENT | DATA SCIENCE | AI</strong></p>
-
-</td>
-</tr>
-</table>
+<p align="center"><strong>SOFTWARE DEVELOPMENT | DATA SCIENCE | AI</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+projects+and+learning+by+doing;Exploring+Python%2C+data+science%2C+and+AI;Turning+ideas+into+working+software;Experimenting.+Improving.+Building." alt="Animated introduction" />
 
