@@ -1,6 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B16,45:102A43,100:0077B6&height=250&section=header&text=TMINUSOMEGA&fontSize=66&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=SOFTWARE%20DEVELOPMENT%20%7C%20DATA%20SCIENCE%20%7C%20AI&descAlignY=59&descSize=17" width="100%" alt="TMINUSOMEGA profile banner" />
+<table width="100%" background="https://64.media.tumblr.com/90745e74ce8cd00b89f7d03370c67f40/9e262ae8cfde02ea-c0/s500x750/e7afbc1acce301cc47f85ebe5a8dc84ed6d9d633.gif">
+<tr>
+<td align="center" height="250">
+
+<h1>TMINUSOMEGA</h1>
+
+<p><strong>SOFTWARE DEVELOPMENT | DATA SCIENCE | AI</strong></p>
+
+</td>
+</tr>
+</table>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+projects+and+learning+by+doing;Exploring+Python%2C+data+science%2C+and+AI;Turning+ideas+into+working+software;Experimenting.+Improving.+Building." alt="Animated introduction" />
 
