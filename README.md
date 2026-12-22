@@ -266,7 +266,6 @@ A learning portfolio containing Python data-analysis work and practical exercise
 <img width="75%" src="https://streak-stats.demolab.com?user=TMINUSOMEGA&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 <img width="48%" src="https://leetcode-stats-card.netlify.app/tminusomega" alt="LeetCode solved problems and difficulty breakdown" />
-<img width="48%" src="https://leetcode-stats-card.netlify.app/tminusomega/contest" alt="LeetCode contest statistics" />
 
 </div>
 
