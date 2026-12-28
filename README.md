@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./falcon-heavy-landing.gif" width="100%" alt="Falcon Heavy booster landing" />
+<img src="https://raw.githubusercontent.com/TMINUSOMEGA/TMINUSOMEGA/main/falcon-heavy-landing.gif" width="100%" alt="Falcon Heavy booster landing" />
 
 # TMINUSOMEGA
 
@@ -33,7 +33,7 @@ I value understanding how things work, documenting what I build, and being hones
 
 ## Featured Work
 
-A selection of repositories that show the different areas I'm working in.
+A complete overview of my public projects and learning portfolios. Each card links directly to its repository.
 
 <table>
 <tr>
@@ -41,34 +41,31 @@ A selection of repositories that show the different areas I'm working in.
 
 ### 🤖 ObserverX
 
-A self-hosted, browser-based AI chat application built around a locally hosted language model.
+A self-hosted, browser-based AI chat application powered by a locally hosted language model.
 
-- Streaming conversations
-- Image understanding
-- Audio transcription with Whisper
-- Document and file processing
-- FastAPI backend and Docker Compose setup
+- Streaming text conversations
+- Image understanding and Whisper audio transcription
+- PDF, DOCX, text, CSV, JSON, and code-file processing
+- FastAPI backend with Docker Compose and llama.cpp
 
-**Technologies:** Python · FastAPI · Docker Compose · llama.cpp · Whisper
+**Stack:** Python · FastAPI · Docker · llama.cpp · Whisper
 
-[**Explore ObserverX →**](https://github.com/TMINUSOMEGA/ObserverX)
+[**Open repository →**](https://github.com/TMINUSOMEGA/ObserverX)
 
 </td>
 <td width="50%" valign="top">
 
 ### 📊 Data Science & Kaggle Portfolio
 
-A collection of **15 projects** covering traditional machine learning, neural networks, regression, classification, and computer vision.
+**15 projects** spanning machine learning, deep learning, regression, classification, and computer vision.
 
-- Credit card fraud and customer churn
-- Spaceship Titanic and prediction challenges
-- Loan payback and F1 pit-stop prediction
-- Butterfly image classification
-- Bone-break image classification experiment
+- Fraud detection, attrition, churn, and prediction tasks
+- Kaggle Playground Series experiments
+- Butterfly and bone-break image classification
 
-**Technologies:** Python · Pandas · NumPy · Scikit-learn · TensorFlow · Keras
+**Stack:** Python · Pandas · NumPy · Scikit-learn · TensorFlow · Keras
 
-[**Explore the portfolio →**](https://github.com/TMINUSOMEGA/Data-Science-Portfolio-Kaggle)
+[**Open portfolio →**](https://github.com/TMINUSOMEGA/Data-Science-Portfolio-Kaggle)
 
 </td>
 </tr>
@@ -77,62 +74,92 @@ A collection of **15 projects** covering traditional machine learning, neural ne
 
 ### 🩻 ChestRay-JN
 
-An educational computer-vision project exploring chest X-ray image classification with an Ultralytics YOLO11 classification model.
+An educational chest X-ray image-classification project using transfer learning with Ultralytics YOLO11.
 
-- Image classification workflow
-- Model training and evaluation
-- Experimentation with computer vision
+**Stack:** Python · PyTorch · Ultralytics YOLO11
 
-**Technologies:** Python · PyTorch · Ultralytics YOLO11
+*Educational project only; not clinically validated and not for medical decisions.*
 
-*For educational purposes only; not a clinically validated diagnostic system.*
-
-[**Explore ChestRay-JN →**](https://github.com/TMINUSOMEGA/ChestRay-JN)
+[**Open repository →**](https://github.com/TMINUSOMEGA/ChestRay-JN)
 
 </td>
 <td width="50%" valign="top">
 
-### 🚘 CarWebsPredics
+### 🙂 Face Detection With Emotions
 
-An end-to-end used-car price prediction web app combining a scikit-learn model with a Django backend and a responsive HTML, CSS, and JavaScript interface.
+A computer-vision project combining face detection with a CNN-based facial-expression classification workflow, including webcam-oriented inference.
 
-**Technologies:** Python · Pandas · Scikit-learn · Django · HTML · CSS · JavaScript\n\n[**Explore CarWebsPredics →**](https://github.com/TMINUSOMEGA/CarWebsPredics)
+**Stack:** Python · OpenCV · TensorFlow/Keras · NumPy · Scikit-learn
+
+[**Open repository →**](https://github.com/TMINUSOMEGA/Face-Detection-With-Emotions)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📓 Data Analysis & Jupyter
+### 🚘 CarWebsPredics
 
-A notebook portfolio containing data-analysis exercises and projects, including the Fandango movie-ratings analysis.
+An end-to-end used-car price prediction application. A scikit-learn regression model is served through Django with a responsive browser interface.
 
-- Exploratory data analysis
-- Data cleaning and transformation
-- Statistical comparisons
-- Data visualization
+**Stack:** Python · Pandas · Scikit-learn · Django · HTML · CSS · JavaScript
 
-**Technologies:** Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter
-
-[**Explore the notebooks →**](https://github.com/TMINUSOMEGA/Data-Analysis-and-Jupyter-Portfolio)
+[**Open repository →**](https://github.com/TMINUSOMEGA/CarWebsPredics)
 
 </td>
 <td width="50%" valign="top">
 
-### 🐍 Python & SQL Portfolios
+### 📓 Data Analysis & Jupyter Portfolio
 
-Separate collections of Python programming practice and SQL exercises, organized into dedicated repositories.
+A curated collection of 52 selected notebooks covering Python-based data analysis, visualization, exploratory analysis, and introductory machine learning.
 
-- Python fundamentals and problem-solving
-- Practical scripts and programming exercises
-- SQL queries and database practice
+[**Open portfolio →**](https://github.com/TMINUSOMEGA/Data-Analysis-and-Jupyter-Portfolio)
 
-[**Python Portfolio →**](https://github.com/TMINUSOMEGA/Python-Portfolio)  
-[**SQL Portfolio →**](https://github.com/TMINUSOMEGA/SQL-Portfolio)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐍 Python Portfolio
+
+A collection of Python practice scripts, programming exercises, small learning projects, and sample data.
+
+[**Open portfolio →**](https://github.com/TMINUSOMEGA/Python-Portfolio)
+
+</td>
+<td width="50%" valign="top">
+
+### 🗃️ SQL Portfolio
+
+SQL exercises and a sample shop database covering filtering, joins, aggregation, table definitions, and data manipulation.
+
+[**Open portfolio →**](https://github.com/TMINUSOMEGA/SQL-Portfolio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 Fandango Movie Ratings Analysis
+
+An exploratory analysis comparing Fandango's displayed movie ratings with ratings from other platforms. This is the original standalone project repository; the project is also included in the consolidated Jupyter portfolio.
+
+[**Open original repository →**](https://github.com/TMINUSOMEGA/Data-Analysis-From-Jupyter-Notebook)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 Python Practice — Test Work
+
+A small beginner-level repository with standalone scripts for practicing input handling, string operations, type conversion, and loops.
+
+[**Open repository →**](https://github.com/TMINUSOMEGA/PythonWorkTest)
 
 </td>
 </tr>
 </table>
+
+[**Browse every public repository on GitHub →**](https://github.com/TMINUSOMEGA?tab=repositories)
 
 ## Technology Stack
 
