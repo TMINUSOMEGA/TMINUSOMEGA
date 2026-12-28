@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TMINUSOMEGA/TMINUSOMEGA/main/falcon-heavy-landing.gif" width="100%" alt="Falcon Heavy booster landing" />
+<img src="./falcon-heavy-landing.gif" width="100%" alt="Falcon Heavy booster landing" />
 
 # TMINUSOMEGA
 
