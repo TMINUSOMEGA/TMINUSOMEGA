@@ -243,9 +243,11 @@ These are technologies I've used, studied, or explored through projects and hand
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TMINUSOMEGA&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=21600" alt="GitHub statistics" />
+<a href="https://github.com/TMINUSOMEGA?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories" /></a>
+<img src="https://img.shields.io/github/followers/TMINUSOMEGA?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/TMINUSOMEGA?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars" alt="Repository stars" />
 
-<img height="170" src="https://streak-stats.demolab.com?user=TMINUSOMEGA&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+**[Open GitHub contribution activity](https://github.com/TMINUSOMEGA?tab=overview)** · **[Browse recent commits](https://github.com/TMINUSOMEGA?tab=overview)**
 
 </div>
 
