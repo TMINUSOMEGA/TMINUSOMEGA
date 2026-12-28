@@ -94,9 +94,9 @@ An educational computer-vision project exploring chest X-ray image classificatio
 
 ### 🚘 CarWebsPredics
 
-A software project focused on car-related prediction and application development.
+An end-to-end used-car price prediction web app combining a scikit-learn model with a Django backend and a responsive HTML, CSS, and JavaScript interface.
 
-[**Explore CarWebsPredics →**](https://github.com/TMINUSOMEGA/CarWebsPredics)
+**Technologies:** Python · Pandas · Scikit-learn · Django · HTML · CSS · JavaScript\n\n[**Explore CarWebsPredics →**](https://github.com/TMINUSOMEGA/CarWebsPredics)
 
 </td>
 </tr>
@@ -197,7 +197,7 @@ These are technologies I've used, studied, or explored through projects and hand
 <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" /></a>
 <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /></a>
 <a href="https://mlflow.org/"><img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" /></a>
-<a href="https://www.aws.com/"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" /></a>
+<a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" /></a>
 <a href="https://www.heroku.com/"><img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku" /></a>
 <a href="https://nginx.org/"><img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" /></a>
 <a href="https://powerbi.microsoft.com/"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" /></a>
