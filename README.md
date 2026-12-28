@@ -1,6 +1,6 @@
 <div align="center">
 
-![Falcon Heavy booster landing](./falcon-heavy-landing.gif)
+![Falcon Heavy booster landing](https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/42ed6b57-267f-47ca-9d57-fe44f3a94598/tower-shot-1.gif?t=1729177015)
 
 # TMINUSOMEGA
 
