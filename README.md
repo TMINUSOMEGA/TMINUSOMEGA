@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./falcon-heavy-landing.gif" width="100%" alt="Falcon Heavy booster landing" />
+![Falcon Heavy booster landing](./falcon-heavy-landing.gif)
 
 # TMINUSOMEGA
 
